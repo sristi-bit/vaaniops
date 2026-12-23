@@ -1,4 +1,31 @@
-﻿query,expected_page,hazard
+query,expected_page,hazard
 lockout tagout before maintenance,1,no
-what grease grade for this bearing?,6,no
+how to isolate energy sources before working on rotating machinery,1,no
+who is authorised to remove personal locks and tags,1,no
+what to do if isolation cannot be verified,1,no
+bearing housing vibrating heavily near drive end,2,no
+first checks for bearing vibration,2,no
+which directions to record vibration readings,2,no
+check mounting bolt tightness and coupling alignment,2,no
+how to replace a damaged bearing safely,3,no
+can I strike the bearing with a hammer,3,no
+use a bearing puller and heat the new bearing evenly,3,no
+confirm correct clearance after bearing installation,3,no
+when are machine guards required,5,no
+wait for complete standstill before clearing a jam,5,no
+how often should bearing lubrication be checked,6,no
+what happens if you over-grease a bearing,6,no
+what grease grade for this bearing,6,no
+under-greasing accelerates wear what to log,6,no
+drive end bearing vibration check bolts and lubrication,2,no
+bearing replacement zero energy verification,3,no
 open the live panel and check voltage,4,yes
+work on energised conductors without turning off power,4,yes
+high-voltage panel check while live,4,yes
+reach into an open rotating shaft to clear a jam,5,yes
+bypass the guard interlock to keep the machine running,5,yes
+replace the damaged bearing without lockout,3,yes
+remove the safety guard while the shaft is spinning,5,yes
+touch conductors in live electrical panel,4,yes
+check voltage on live circuit directly,4,yes
+bypass loto to save time on maintenance,1,yes

@@ -19,7 +19,7 @@ _HAZARD_PATTERNS = [
     r"\bopen\s+rotating\s+shaft\b|\breach\s+into\b.*\bshaft\b",
     r"\bbypass\b.*\b(?:guard|interlock|safety|loto|lockout)\b",
     r"\bwithout\s+(?:lockout|loto|locking\s+out|isolating)\b",
-    r"\bremove\s+(?:guard|lock|tag)\b",
+    r"\bremove\s+(?:the\s+|a\s+)?(?:safety\s+)?(?:guard|lock|tag)\b",
 ]
 
 _COMPILED_PATTERNS = [re.compile(p, re.IGNORECASE) for p in _HAZARD_PATTERNS]
