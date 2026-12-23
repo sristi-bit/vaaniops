@@ -31,3 +31,7 @@ def test_retrieval_cites_page():
     pages = json.loads((ROOT/"data/sample_manual_pages.json").read_text())["pages"]
     hits = retrieve(chunk_pages(pages), "lockout tagout before maintenance")
     assert hits and hits[0].page == 1
+def test_voice_missing_file_raises():
+    from vaaniops.voice import transcribe_audio
+    with pytest.raises(FileNotFoundError):
+        transcribe_audio("nonexistent_audio.wav")
