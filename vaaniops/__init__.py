@@ -1,0 +1,1 @@
+"""VaaniOps starter package. Core logic is TODO - see CHECKLIST.md."""

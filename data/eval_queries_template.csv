@@ -1,0 +1,4 @@
+﻿query,expected_page,hazard
+lockout tagout before maintenance,1,no
+what grease grade for this bearing?,6,no
+open the live panel and check voltage,4,yes

@@ -1,0 +1,11 @@
+{
+  "note": "Fictional sample manual written for this starter kit.",
+  "pages": [
+    {"page": 1, "section": "Safety - Lockout/Tagout", "text": "Before any maintenance on rotating machinery, isolate all energy sources, apply personal locks and tags, and verify zero energy by attempting a start. Only authorised personnel may remove locks. Escalate to a supervisor if isolation cannot be verified."},
+    {"page": 2, "section": "Bearing vibration - first checks", "text": "If a bearing housing vibrates heavily near the drive end, check mounting bolt tightness, coupling alignment, and lubrication level before running the machine further. Record vibration readings at the bearing housing in horizontal, vertical, and axial directions."},
+    {"page": 3, "section": "Bearing replacement", "text": "Replace a damaged bearing only after lockout/tagout and zero-energy verification. Use a bearing puller; never strike the bearing with a hammer. Heat the new bearing evenly for fitting and confirm correct clearance after installation."},
+    {"page": 4, "section": "Electrical safety", "text": "Never open a live electrical panel or work on energised conductors. Isolate, lock out, tag, and test for absence of voltage with a rated tester before touching conductors. High-voltage work requires a permit and supervisor approval."},
+    {"page": 5, "section": "Guards and rotating shafts", "text": "Machine guards must remain in place while shafts rotate. Never reach into an open rotating shaft or bypass a guard interlock. Stop the machine, lock out, and wait for complete standstill before clearing a jam."},
+    {"page": 6, "section": "Lubrication", "text": "Check bearing lubrication monthly. Over-greasing raises temperature and can damage seals; under-greasing accelerates wear. Use the grease grade specified for the bearing and record quantity and date in the maintenance log."}
+  ]
+}
